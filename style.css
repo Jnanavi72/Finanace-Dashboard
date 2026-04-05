@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f3f4f6;
+}
+
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #d92828, #ea339b);
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.sidebar .active {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.header input {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 15px;
+  border-radius: 12px;
+  color: white;
+}
+
+.purple { background: #6d0f6a94; }
+.red { background: #ef4444; }
+.blue { background: #4f19f0; }
+.orange { background: #ff520eee; }
+
+/* Charts */
+.charts {
+  display: flex;
+  gap: 20px;
+}
+
+.chart-box {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* Bottom */
+.bottom {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.activity, .table-box {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* Table */
+table {
+  width: 100%;
+}
+
+th, td {
+  padding: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .cards, .charts, .bottom {
+    flex-direction: column;
+  }
+}

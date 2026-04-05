@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Modern Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>💼 Finance</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Analytics</li>
+      <li>Wallet</li>
+      <li>Portfolio</li>
+      <li>Settings</li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="header">
+      <h2>Welcome Jnanavi</h2>
+      <input type="text" placeholder="Search..." />
+    </div>
+
+    <!-- Cards -->
+    <div class="cards">
+      <div class="card purple">Total Accounts <br><b>$4200</b></div>
+      <div class="card red">Equity Ratio <br><b>$12800</b></div>
+      <div class="card blue">Credit Equity <br><b>$2300</b></div>
+      <div class="card orange">Debt Equity <br><b>$8500</b></div>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="charts">
+
+      <div class="chart-box">
+        <h3>Wallet Analytics</h3>
+        <canvas id="lineChart"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h3>Traffic</h3>
+        <canvas id="pieChart"></canvas>
+      </div>
+
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom">
+
+      <div class="activity">
+        <h3>Recent Activities</h3>
+        <p>✔ Task Updated</p>
+        <p>✔ Deal Added</p>
+        <p>✔ Article Published</p>
+      </div>
+
+      <div class="table-box">
+        <h3>Orders</h3>
+        <table>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+          </tr>
+          <tr>
+            <td>123</td>
+            <td>Client A</td>
+            <td>$250</td>
+          </tr>
+          <tr>
+            <td>456</td>
+            <td>Client B</td>
+            <td>$500</td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
